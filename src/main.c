@@ -53,6 +53,7 @@ int multiplication(int a, int b) {
 float division(int a, int b) {
     if (b == 0)
     printf("Soustraction : %d - %d = %d\n", x, y, soustraction(x, y));
+    printf("Division : %d / %d = %.2f\n", x, y, division(x, y));
         return 0;
     return (float)a / b;
 }
