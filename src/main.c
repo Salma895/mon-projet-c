@@ -11,19 +11,18 @@ int main() {
     printf("Valeurs initiales : x = %d, y = %d\n\n", x, y);
 
     printf("Addition : %d + %d = %d\n",
-           x, y, addition(x,y));
+           x, y, addition(x, y));
 
     printf("Soustraction : %d - %d = %d\n",
-           x, y, soustraction(x,y));
+           x, y, soustraction(x, y));
 
     printf("Multiplication : %d * %d = %d\n",
-           x, y, multiplication(x,y));
+           x, y, multiplication(x, y));
 
     if (y != 0) {
         printf("Division : %d / %d = %.2f\n",
-               x, y, division(x,y));
-    }
-    else {
+               x, y, division(x, y));
+    } else {
         printf("Division par zero impossible\n");
     }
 
@@ -35,10 +34,18 @@ int main() {
     printf("Nouvelles valeurs : x = %d, y = %d\n", x, y);
 
     printf("Addition : %d + %d = %d\n",
-           x, y, addition(x,y));
+           x, y, addition(x, y));
+    printf("Soustraction : %d - %d = %d\n",
+           x, y, soustraction(x, y));
+    printf("Division : %d / %d = %.2f\n",
+           x, y, division(x, y));
+    printf("Puissance : %d ^ %d = %d\n",
+           x, y, puissance(x, y));
 
     return 0;
-}int addition(int a, int b) {
+}
+
+int addition(int a, int b) {
     return a + b;
 }
 
@@ -52,8 +59,14 @@ int multiplication(int a, int b) {
 
 float division(int a, int b) {
     if (b == 0)
-    printf("Soustraction : %d - %d = %d\n", x, y, soustraction(x, y));
-    printf("Division : %d / %d = %.2f\n", x, y, division(x, y));
         return 0;
     return (float)a / b;
+}
+
+int puissance(int base, int exposant) {
+    int resultat = 1;
+    for (int i = 0; i < exposant; i++) {
+        resultat *= base;
+    }
+    return resultat;
 }
