@@ -17,3 +17,4 @@ make run
 
 ## Nettoyage
 make clean
+Projet realise dans le cadre du TP Git et GitHub.
