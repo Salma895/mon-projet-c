@@ -5,6 +5,7 @@
 int main() {
 
     int x = 30, y = 6;
+    printf("Bienvenue dans la calculatrice !\n");
 
 
     printf("=== Calculatrice basique ===\n\n");
