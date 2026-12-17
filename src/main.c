@@ -4,7 +4,7 @@
 
 int main() {
 
-    int x = 10, y = 5;
+    int x = 30, y = 6;
 
     printf("=== Calculatrice basique ===\n\n");
 
